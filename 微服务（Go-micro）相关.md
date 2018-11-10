@@ -60,7 +60,7 @@ func GoroutineFunc(loops int) {
 	service.Init()
 	tr := grpc.NewTransport()
 
-	c, err := tr.Dial("192.168.2.50:8888")
+	c, err := tr.Dial("192.168.2.XX:8888")
 	if err != nil {
 		fmt.Println("Unexpected dial err: %v", err)
 	}
