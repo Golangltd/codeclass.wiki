@@ -168,4 +168,4 @@ func main() {
 }
 ```
 测试性能截图：
- 
+ ![性能测试截图](https://github.com/Golangltd/codeclass/blob/master/Go%E8%AF%AD%E8%A8%80%E5%BE%AE%E6%9C%8D%E5%8A%A1(%E7%BB%BC%E5%90%88%E5%A4%A7%E5%85%A8)/Go-micro/%E6%80%A7%E8%83%BD%E6%B5%8B%E8%AF%95%E6%88%AA%E5%9B%BE.png)
