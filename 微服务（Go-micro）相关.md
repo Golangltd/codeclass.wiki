@@ -156,8 +156,6 @@ func main() {
 		}
 	}()
 
-	proto.RegisterTransportHandler(service.Server(), nil)
-
 	// Run server
 	if err := service.Run(); err != nil {
 		log.Fatal(err)
