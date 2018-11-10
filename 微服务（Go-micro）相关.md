@@ -10,7 +10,8 @@
 
 #Go-micro GRPC例子：
 client：
-`package main
+`
+package main
 
 import (
 	_ "context"
@@ -28,7 +29,6 @@ import (
 
 var GW sync.WaitGroup
 var Scount int
-
 func main() {
 
 	fmt.Println(os.Args[1:])
@@ -162,6 +162,7 @@ func main() {
 	return
 
 }
+
 `
 测试性能截图：
  
