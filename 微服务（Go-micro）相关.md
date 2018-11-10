@@ -1,20 +1,21 @@
 
-# 官方文档：
+## 官方文档：
 [Go-micro文档地址](https://lixiangyun.gitbooks.io/go-micro/Overview/Architecture.html)
 
-# Go-micro下载地址：
+## Go-micro下载地址：
 [github下载地址](https://github.com/micro)
 
-#Go-micro插件地址：
+## Go-micro插件地址：
 [go-plugins(插件)](https://github.com/micro/go-plugins)
 
-#Go-micro GRPC例子：
+## Go-micro GRPC例子：
 client：
-`
+
+```golang
 package main
 
 import (
-	_ "context"
+    _ "context"
 	"flag"
 	"fmt"
 	"os"
@@ -88,12 +89,15 @@ func GoroutineFunc(loops int) {
 	GW.Done()
 	return
 }
-`
+```
 server:
-`package main
+
+
+```golang
+package main
 
 import (
-	"log"
+    "log"
 	"time"
 
 	context "context"
@@ -162,7 +166,6 @@ func main() {
 	return
 
 }
-
-`
+```
 测试性能截图：
  
