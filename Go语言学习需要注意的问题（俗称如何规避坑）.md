@@ -8,6 +8,18 @@
       
 问题四  堆内存 -- 频繁对象申请
 
-问题五  定时器操作  tick  after 区别； 源码级别查看
+问题五  定时器操作  Ticker After 区别
 
-问题六  开源项目  leaf 等
+      `func Timer() {
+	ttime := time.Ticker(time.Second * 10)
+	for {
+		select {
+		case <-ttime:
+		case <-time.After(time.Second * 10):
+		case <-time.Ticker(time.Second * 10):
+		}
+	}
+	return
+}`
+
+问题六  开源项目
